@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=CronPaper
+GenericName=Wallpaper Manager
+Comment=Gerenciador de papéis de parede com troca automática
+Exec=cronpaper
+Icon=com.ygorlazaro.CronPaper
+Terminal=false
+Type=Application
+Categories=Settings;DesktopSettings;
+StartupNotify=true
+Keywords=wallpaper;background;cron;schedule;
+MimeType=image/jpeg;image/png;image/bmp;image/webp;
